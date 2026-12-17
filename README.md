@@ -26,6 +26,12 @@ Captured from an isolated copy of the original frontend using a fictional family
 ### Sign-in interface
 ![Sign-in](screenshots/01-login.png)
 
+### Family diary and visibility controls
+
+![Family diary and visibility controls](screenshots/04-family-diary.png)
+
+Three fictional text entries illustrate the visibility settings. No real diary data or access-control changes were made.
+
 ## Architecture
 
 ```mermaid
