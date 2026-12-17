@@ -32,6 +32,12 @@ Captured from an isolated copy of the original frontend using a fictional family
 
 Three fictional text entries illustrate the visibility settings. No real diary data or access-control changes were made.
 
+### Family albums
+
+![Family albums](screenshots/05-family-albums.png)
+
+Fictional album names with empty media collections; no personal photos are included.
+
 ## Architecture
 
 ```mermaid
